@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "esbuild": "^0.19.2",
-    "wrangler": "^3.5.0",
+    "wrangler": "^4.177.0",
     "@typescript-eslint/eslint-plugin": "^6.0.0",
     "@typescript-eslint/parser": "^6.0.0",
     "eslint": "^8.45.0",
