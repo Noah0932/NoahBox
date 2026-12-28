@@ -24,7 +24,7 @@
     "precommit": "npm run lint && npm run format:check"
   },
   "dependencies": {
-    "hono": "^3.5.0",
+    "hono": "^4.13.26",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
